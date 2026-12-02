@@ -1,0 +1,31 @@
+# Private planning notes (personal deadlines and context)
+PLANNING_PROMPT.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Data, models and outputs
+data/raw/
+data/interim/
+checkpoints/
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+wandb/
+mlruns/
+
+# OS
+.DS_Store
