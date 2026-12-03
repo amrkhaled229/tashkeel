@@ -1,0 +1,38 @@
+[
+  {
+    "split": "fadel_train",
+    "style": "CA",
+    "lines": 50000,
+    "words": 2103156,
+    "letters": 8356033,
+    "pct_letters_marked": 82.21,
+    "sha256": "f8ce279b6788f6a4fd756075a087616c36d7803de46e48938e81c7d79cfcfcb5"
+  },
+  {
+    "split": "fadel_val",
+    "style": "CA",
+    "lines": 2500,
+    "words": 102479,
+    "letters": 407434,
+    "pct_letters_marked": 82.24,
+    "sha256": "0fde23882c51fa41248324ff9a5e1cc2a921714389d7c3cba419fd5eeae9c710"
+  },
+  {
+    "split": "fadel_test",
+    "style": "CA",
+    "lines": 2500,
+    "words": 107291,
+    "letters": 426469,
+    "pct_letters_marked": 82.19,
+    "sha256": "4e851ff836f0a178abb15d9f4a8bcf92748b77cc0d67030d9fae2fbe698baa12"
+  },
+  {
+    "split": "wikinews2014",
+    "style": "MSA",
+    "lines": 393,
+    "words": 16208,
+    "letters": 78551,
+    "pct_letters_marked": 76.8,
+    "sha256": "aa6ac8a6efc2aabef0e41c6616154b531103ad60f0e3d262b698ffb54b14edfa"
+  }
+]

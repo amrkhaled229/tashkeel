@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "system": "r1_most_frequent_word",
+  "label": "R1 · most frequent form per word",
+  "test_set": "wikinews2014",
+  "style": "MSA",
+  "n_lines": 393,
+  "der": {
+    "ce_incl": 37.3426,
+    "noce_incl": 34.7224,
+    "ce_excl": 48.4302,
+    "noce_excl": 45.4775
+  },
+  "wer": {
+    "ce_incl": 57.8171,
+    "noce_incl": 41.0476,
+    "ce_excl": 57.5271,
+    "noce_excl": 40.9366
+  },
+  "preservation": {
+    "letters_preserved": 100.0,
+    "exact_preserved": 100.0,
+    "words_altered": 0.0
+  },
+  "meta": {
+    "git_sha": "f869ec9f4ca39be6d54bd1302920fbd5a4860b0b",
+    "git_dirty": true,
+    "data_sha256": {
+      "fadel_train": "f8ce279b6788f6a4fd756075a087616c36d7803de46e48938e81c7d79cfcfcb5",
+      "wikinews2014": "aa6ac8a6efc2aabef0e41c6616154b531103ad60f0e3d262b698ffb54b14edfa"
+    },
+    "config": {
+      "system": "r1",
+      "train_split": "fadel_train"
+    },
+    "created": "2026-12-03T00:04:51+00:00",
+    "python": "3.12.16",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "predict_seconds": 0.023
+  }
+}

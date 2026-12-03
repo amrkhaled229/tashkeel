@@ -1,0 +1,50 @@
+# Every dataset is downloaded from its original repository at a pinned commit and
+# checked against a SHA-256. Nothing here is re-hosted by this project.
+# Licences and terms: see PLAN.md §4.
+
+sources:
+  fadel:
+    repo: AliOsm/arabic-text-diacritization
+    commit: e083579c03e489936200b69d792fd426bb576743
+    terms: "Repo MIT. Text derived from the Tashkeela corpus (GPLv2, sourceforge.net/projects/tashkeela)."
+    cite: "Fadel et al. 2019, Arabic Text Diacritization Using Deep Neural Networks, arXiv:1905.01965"
+    files:
+      dataset/train.txt: {sha256: f8ce279b6788f6a4fd756075a087616c36d7803de46e48938e81c7d79cfcfcb5, subset: train}
+      dataset/val.txt: {sha256: 0fde23882c51fa41248324ff9a5e1cc2a921714389d7c3cba419fd5eeae9c710, subset: eval}
+      dataset/test.txt: {sha256: 4e851ff836f0a178abb15d9f4a8bcf92748b77cc0d67030d9fae2fbe698baa12, subset: eval}
+      # Outputs of existing systems, used to verify our metric against Fadel's published tables.
+      existing_systems/shakkala/split_test.txt: {sha256: dc909e71e2447590bc22532234a029b9fd525daf57a9e393a65e5238e9d80fe6, subset: eval}
+      existing_systems/shakkala/fixed_output.txt: {sha256: 5452e486711651d0b72128f4b5e5549f1998dbfed7b88d5412107067eafecaff, subset: eval}
+      existing_systems/shakkala/der_wer_statistics.txt: {sha256: 6351e43363df31f25e71c8fdd50265fce62cfaf5de917fef2e996f612531559c, subset: eval}
+      existing_systems/mishkal/fixed_output.txt: {sha256: dbf6938b8d9125d61f2a2440bc950fb19a009173317644144d21796fe9edec6f, subset: eval}
+      existing_systems/mishkal/der_wer_statistics.txt: {sha256: 5063275c4cd8e701e7e356fb3724161b923959e8611415e22e926d133583aa1c, subset: eval}
+      existing_systems/farasa/fixed_output.txt: {sha256: 4388a22dc7966f257255c9a2cce775e76b0eb87d9de26579bd7a6322602d249d, subset: eval}
+      existing_systems/farasa/der_wer_statistics.txt: {sha256: 91e4dcd6f3852a1c28b156c907f24ef5422465015b3ca42962f0e2fc8289ee1c, subset: eval}
+      existing_systems/madamira/fixed_output.txt: {sha256: d314bcaccaa551a92daa2a999c5b632a3b13776fef3432a0848703852bde9ffc, subset: eval}
+      existing_systems/madamira/der_wer_statistics.txt: {sha256: 02f1d41d989202174dad80ad95f22239236b79ae1d810b605337f5d24b5b41e5, subset: eval}
+
+  wikinews_qcri:
+    repo: qcri/advancing-arabic-diacritization
+    commit: b677f2e35818fe1cc8c71c06a250416e5e4622d1
+    terms: "No licence file; README: 'publicly shareable'. Evaluation only, never re-hosted."
+    cite: "Darwish et al. 2017 (WikiNews-2014); Mohamed & Mubarak, EMNLP 2025 (multi-reference, WikiNews-2024)"
+    files:
+      WikiNews_Benchmarks/WikiNews_2014.txt.diac: {sha256: aa6ac8a6efc2aabef0e41c6616154b531103ad60f0e3d262b698ffb54b14edfa, subset: eval}
+
+  farasa:
+    repo: kdarwish/Farasa
+    commit: d1fa27050cee4af81b47b6f39ac671cefb22e049
+    terms: "README: 'Feel free to copy and distribute the files.' Text from Wikinews (CC BY 2.5)."
+    cite: "Darwish, Mubarak & Abdelali 2017, Arabic Diacritization: Stats, Rules, and Hacks (WANLP)"
+    files:
+      WikiNewsTruth.txt: {sha256: 179718bbc88b348a22a9e925c49ce3b898d725682b6ab2539eb521d6f21319a1, subset: eval}
+      WikiNews.pos.ref: {sha256: 49e91338219d395ec2cd538fe21c071f45239079fdf15eae18d8aa3b5a7d429b, subset: eval}
+
+# Named splits used by loaders, models and results.
+splits:
+  fadel_train: {source: fadel, path: dataset/train.txt, style: CA}
+  fadel_val: {source: fadel, path: dataset/val.txt, style: CA}
+  fadel_test: {source: fadel, path: dataset/test.txt, style: CA}
+  wikinews2014: {source: wikinews_qcri, path: WikiNews_Benchmarks/WikiNews_2014.txt.diac, style: MSA}
+
+test_sets: [fadel_test, wikinews2014]
