@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "system": "r0_no_diacritics",
+  "label": "R0 · no diacritics",
+  "test_set": "fadel_test",
+  "style": "CA",
+  "n_lines": 2500,
+  "der": {
+    "ce_incl": 82.1935,
+    "noce_incl": 83.2817,
+    "ce_excl": 100.0,
+    "noce_excl": 100.0
+  },
+  "wer": {
+    "ce_incl": 99.5191,
+    "noce_incl": 98.8927,
+    "ce_excl": 99.5191,
+    "noce_excl": 98.8927
+  },
+  "preservation": {
+    "letters_preserved": 100.0,
+    "exact_preserved": 100.0,
+    "words_altered": 0.0
+  },
+  "meta": {
+    "git_sha": "c4c5a334f9d9156abca1f2ca9b6b1ece4c672904",
+    "git_dirty": false,
+    "data_sha256": {
+      "fadel_test": "4e851ff836f0a178abb15d9f4a8bcf92748b77cc0d67030d9fae2fbe698baa12"
+    },
+    "config": {
+      "system": "r0",
+      "train_split": null
+    },
+    "created": "2026-12-04T20:29:53+00:00",
+    "python": "3.12.16",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "predict_seconds": 0.06
+  }
+}

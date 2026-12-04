@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "system": "r0_no_diacritics",
+  "label": "R0 · no diacritics",
+  "test_set": "wikinews2014",
+  "style": "MSA",
+  "n_lines": 393,
+  "der": {
+    "ce_incl": 76.7985,
+    "noce_incl": 76.0968,
+    "ce_excl": 100.0,
+    "noce_excl": 100.0
+  },
+  "wer": {
+    "ce_incl": 99.963,
+    "noce_incl": 99.6607,
+    "ce_excl": 99.963,
+    "noce_excl": 99.6607
+  },
+  "preservation": {
+    "letters_preserved": 100.0,
+    "exact_preserved": 100.0,
+    "words_altered": 0.0
+  },
+  "meta": {
+    "git_sha": "c4c5a334f9d9156abca1f2ca9b6b1ece4c672904",
+    "git_dirty": false,
+    "data_sha256": {
+      "wikinews2014": "aa6ac8a6efc2aabef0e41c6616154b531103ad60f0e3d262b698ffb54b14edfa"
+    },
+    "config": {
+      "system": "r0",
+      "train_split": null
+    },
+    "created": "2026-12-04T20:29:53+00:00",
+    "python": "3.12.16",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "predict_seconds": 0.01
+  }
+}
