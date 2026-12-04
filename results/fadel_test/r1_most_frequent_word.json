@@ -23,8 +23,8 @@
     "words_altered": 0.0
   },
   "meta": {
-    "git_sha": "f869ec9f4ca39be6d54bd1302920fbd5a4860b0b",
-    "git_dirty": true,
+    "git_sha": "c4c5a334f9d9156abca1f2ca9b6b1ece4c672904",
+    "git_dirty": false,
     "data_sha256": {
       "fadel_train": "f8ce279b6788f6a4fd756075a087616c36d7803de46e48938e81c7d79cfcfcb5",
       "fadel_test": "4e851ff836f0a178abb15d9f4a8bcf92748b77cc0d67030d9fae2fbe698baa12"
@@ -33,9 +33,9 @@
       "system": "r1",
       "train_split": "fadel_train"
     },
-    "created": "2026-12-03T00:04:50+00:00",
+    "created": "2026-12-04T20:29:57+00:00",
     "python": "3.12.16",
     "platform": "macOS-27.0.1-arm64-arm-64bit",
-    "predict_seconds": 0.132
+    "predict_seconds": 0.138
   }
 }
